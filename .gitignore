@@ -1,0 +1,9 @@
+# Data, audio and model weights are too big for GitHub; the README links to them.
+Data/
+Audio/
+Model*/
+*.pt
+*.tar
+.ipynb_checkpoints/
+__pycache__/
+desktop.ini

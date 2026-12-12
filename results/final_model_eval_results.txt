@@ -1,0 +1,47 @@
+Run: NVIDIA GeForce RTX 5070 Ti, standard split, 1 epoch(s), bf16, seed 42, training time 76m 44s, WavLM-Large trained (Mamba-2 notebook recipe, OneCycle over 1 epochs), transformer 12 layers, alternating attention, dropout 0.1, MoE 2 experts top-1 (aux 0.01), WavLM last 1 layer(s) averaged, trained on LibriSpeech + MELD, both heads, task vectors in front (speech-to-text / emotion, 2 passes), 2-expert MoE in every layer, started from stage 1 (encoder_libri_alternating_L12_wl1_do0.1)
+
+Validation CTC Loss:         0.5659
+Validation LibriSpeech WER:  0.1149 | CER: 0.0540
+Validation MELD WER:         0.5470 | CER: 0.3021
+Validation MELD Emotion Acc: 0.5481 | Balanced Acc: 0.5132
+
+Validation MELD Confusion Matrix (rows=true, cols=pred):
+          neutral  joy  anger  surprise
+neutral       289   45     72        58
+joy            53   55     36        19
+anger          30   17     91        13
+surprise       34   18     23        72
+
+Eval CTC Loss:         0.9472
+Eval LibriSpeech WER:  0.1228 | CER: 0.0633
+Eval MELD WER:         0.5455 | CER: 0.3034
+Eval MELD Emotion Acc: 0.5491 | Balanced Acc: 0.5029
+
+Eval MELD Confusion Matrix (rows=true, cols=pred):
+          neutral  joy  anger  surprise
+neutral       777  142    209       113
+joy           143  135     68        51
+anger          76   27    196        37
+surprise       68   28     53       128
+
+Sample Emotionally Aware Closed Captions (MELD Eval):
+[01] TRUE [NEUTRAL]: y'know
+     PRED [NEUTRAL]: 
+[02] TRUE [SURPRISE]: oh my god
+     PRED [SURPRISE]: oh my god
+[03] TRUE [NEUTRAL]: yeah uh huh a dollars
+     PRED [NEUTRAL]: yeah i' fe hunreddolars
+[04] TRUE [JOY]: ohh that s a good one
+     PRED [NEUTRAL]: o that's a good one
+[05] TRUE [NEUTRAL]: all right well i m gonna put my sweats back on
+     PRED [NEUTRAL]: alright well i'mgonna put my swets back on
+[06] TRUE [NEUTRAL]: wait give him a minute
+     PRED [ANGER]: ai
+[07] TRUE [ANGER]: well you broke up with julie grath how much weight could she have gained
+     PRED [SURPRISE]: yo brok up a july gra how much wat s she hve gan
+[08] TRUE [SURPRISE]: you're not serious i mean you really you really talk to it
+     PRED [NEUTRAL]: you're not serious meanouyou rellyyou really tao
+[09] TRUE [NEUTRAL]: now joey you go down there and you suck up to him i mean you suck like you ve never sucked before
+     PRED [ANGER]: n you go down there and you suck up to him imean you suck like you've never sucked before
+[10] TRUE [ANGER]: ow my ass okay okay oh shhh
+     PRED [JOY]: ookk

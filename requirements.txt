@@ -1,0 +1,15 @@
+# Versions the final notebook was tested with (Python 3.13). Install PyTorch with CUDA first, see README.
+torch==2.11.0
+transformers==5.25.1
+numpy==2.5.2
+pandas==3.0.5
+scikit-learn==1.9.1
+soundfile==0.14.0
+tqdm==4.70.1
+ipykernel==7.4.0
+jupyterlab
+# Only for the data and plot notebooks
+huggingface_hub
+pyarrow
+matplotlib
+imageio-ffmpeg
